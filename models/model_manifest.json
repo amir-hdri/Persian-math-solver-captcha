@@ -1,0 +1,15 @@
+{
+  "saved_at": "2026-04-04T01:14:52",
+  "updated_at": "2026-06-30T11:24:00",
+  "model": "models/Persian_math_solver_captcha.pth",
+  "model_name": "Persian math solver captcha",
+  "framework": "PyTorch",
+  "architecture": "SimpleCNN (Conv-Pool-Conv-Pool-FC-Dropout-FC)",
+  "input_size": "28x28 grayscale",
+  "num_classes": 10,
+  "classes": [
+    "0", "1", "2", "3", "4",
+    "5", "6", "7", "8", "plus"
+  ],
+  "validation_accuracy": 97.60
+}

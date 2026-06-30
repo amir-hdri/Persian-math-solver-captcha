@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.env
+
+# Data (raw/processed are auto-generated)
+data/raw/
+data/processed/
+data/labeling_log.csv
+
+# Models (weights are tracked, but exports not)
+models/exports/
+models/*.pt
+models/*.onnx
+!models/Persian_math_solver_captcha.pth
+!models/captcha_cnn.pth
+!models/templates/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Reports (auto-generated)
+reports/
+
+# Config
+config/local/
